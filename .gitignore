@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+ml/models/
+venv/
+.venv/
+node_modules/
+dist/
+build/
+secret-*.key

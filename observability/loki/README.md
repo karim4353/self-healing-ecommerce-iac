@@ -1,0 +1,1 @@
+Loki config placeholder. Use promtail to push logs to Loki.

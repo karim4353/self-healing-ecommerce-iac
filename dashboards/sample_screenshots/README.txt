@@ -1,0 +1,1 @@
+Placeholder PNGs not included in demo to keep ZIP small.

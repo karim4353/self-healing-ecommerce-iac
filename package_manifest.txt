@@ -1,0 +1,17 @@
+README.md - project overview, quickstart, safety & cost notes
+LICENSE - MIT license
+.env.example - placeholders for credentials & config
+docs/ - design and operational docs
+infrastructure/ - IaC (terraform examples, helm charts, k8s manifests, docker-compose)
+services/ - microservices (API, frontend, catalog, DB)
+observability/ - Prometheus/Grafana/Loki configs & alerts
+ml/ - anomaly detection & predictive scaling code
+self_healer/ - operator/controller & playbooks
+chatops/ - Slack/Teams stub for approvals
+load/ - load generator & scenarios
+dashboards/ - Grafana exports & screenshots
+tools/ - run_demo orchestration & teardown scripts
+tests/ - unit & integration tests
+ci/ - GitHub Actions workflow
+examples/ - sample metrics & playbooks
+docs_templates/ - postmortem & incident templates

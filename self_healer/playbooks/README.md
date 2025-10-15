@@ -1,0 +1,1 @@
+Playbooks are YAML sequences mapping alert -> actions. Use 'manual_approval: true' to require ChatOps approval.

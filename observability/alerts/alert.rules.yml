@@ -1,0 +1,17 @@
+groups:
+- name: ecom.rules
+  rules:
+  - alert: APILatencyHigh
+    expr: histogram_quantile(0.95, sum(rate(api_request_latency_seconds_bucket[2m])) by (le)) > 1.0
+    for: 1m
+    labels:
+      severity: page
+    annotations:
+      summary: "API 95th latency > 1s"
+  - alert: APIErrorRateHigh
+    expr: increase(api_errors_total[2m]) > 5
+    for: 1m
+    labels:
+      severity: page
+    annotations:
+      summary: "API errors increased rapidly"

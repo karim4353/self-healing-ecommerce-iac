@@ -1,0 +1,15 @@
+{
+  "title": "Self-Heal Overview",
+  "panels": [
+    {
+      "type": "text",
+      "title": "Overview",
+      "gridPos": {
+        "h": 2,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      }
+    }
+  ]
+}

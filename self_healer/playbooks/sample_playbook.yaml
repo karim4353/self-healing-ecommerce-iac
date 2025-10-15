@@ -1,0 +1,9 @@
+# Example playbook mapping alert -> sequence of actions
+alert: APILatencyHigh
+manual_approval: false
+actions:
+  - action: scale_deployment
+    name: api
+    replicas: 5
+  - action: restart_pod
+    pod_name: api-0

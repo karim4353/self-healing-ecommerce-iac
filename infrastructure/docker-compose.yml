@@ -1,0 +1,28 @@
+version: '3.7'
+services:
+  prometheus:
+    image: prom/prometheus:v2.48.1
+    volumes:
+      - ./observability/prometheus:/etc/prometheus
+    ports:
+      - "9090:9090"
+  grafana:
+    image: grafana/grafana:9.5.0
+    ports:
+      - "3000:3000"
+  loki:
+    image: grafana/loki:2.8.2
+    ports:
+      - "3100:3100"
+  mlserve:
+    build: ../ml/serve
+    ports:
+      - "8000:8000"
+  api:
+    build: ../services/api
+    ports:
+      - "8080:8080"
+  frontend:
+    build: ../services/frontend
+    ports:
+      - "8081:80"

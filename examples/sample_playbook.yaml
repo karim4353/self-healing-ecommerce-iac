@@ -1,0 +1,5 @@
+alert: APILatencyHigh
+actions:
+  - action: scale_deployment
+    name: api
+    replicas: 5
